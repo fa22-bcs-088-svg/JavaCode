@@ -22,6 +22,7 @@ public class LinkedL {
 //        for (int i : newCar) {
 //            System.out.println(i);
 //        }
+        newCar.add(32);
         for(int i=0; i<newCar.size(); i++){
             System.out.println(newCar.get(i));
         }
